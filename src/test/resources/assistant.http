@@ -1,0 +1,5 @@
+@port = 8080
+@baseUrl = http://localhost:{{port}}
+
+### Poser une question
+GET {{baseUrl}}/assistant?query=Quelle%20est%20la%20capitale%20de%20la%20France%20?

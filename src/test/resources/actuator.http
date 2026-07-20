@@ -1,0 +1,8 @@
+@port = 8080
+@baseUrl = http://localhost:{{port}}
+
+### Health
+GET {{baseUrl}}/actuator/health
+
+### Prometheus metrics
+GET {{baseUrl}}/actuator/prometheus

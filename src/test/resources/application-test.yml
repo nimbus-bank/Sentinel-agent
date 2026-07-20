@@ -1,0 +1,11 @@
+spring:
+  ai:
+    google:
+      genai:
+        api-key: test-key
+
+logging:
+  level:
+    root: WARN
+    tech.hk.sentinel: DEBUG
+    org.springframework: WARN
